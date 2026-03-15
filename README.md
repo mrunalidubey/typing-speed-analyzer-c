@@ -17,3 +17,4 @@ Compile:
 clang typing_speed.c -o typing_speed
 Run:
 ./typing_speed
+# typing-speed-analyzer-c
